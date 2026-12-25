@@ -1,4 +1,4 @@
-import { GraduationCap, Heart, Code } from "lucide-react";
+import { GraduationCap, Heart, Code, Sparkles } from "lucide-react";
 
 const ProfileSection = () => {
   return (
